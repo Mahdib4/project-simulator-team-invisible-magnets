@@ -1,0 +1,1 @@
+As a Government Official, I want to assign roles and permissions to different users so that each user can access only the features relevant to their responsibilities.
